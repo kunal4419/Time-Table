@@ -1,0 +1,674 @@
+[
+  {
+    "day": "Monday",
+    "slots": [
+      {
+        "slotNumber": 1,
+        "startTime": "09:30",
+        "endTime": "10:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Industrial IOT and Automation",
+            "sessionType": "tutorial",
+            "faculty": ["Trilochan Sahoo"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      },
+      {
+        "slotNumber": 2,
+        "startTime": "10:30",
+        "endTime": "11:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Competitive Coding (Skill)",
+            "sessionType": "lab",
+            "faculty": ["Dr. Durga Prasad Tripathy"],
+            "room": "CSE-6th-A-room-301"
+          }
+        ]
+      },
+      {
+        "slotNumber": 3,
+        "startTime": "11:30",
+        "endTime": "12:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Competitive Coding (Skill)",
+            "sessionType": "lab",
+            "faculty": ["Dr. Durga Prasad Tripathy"],
+            "room": "CSE-6th-A-room-301"
+          }
+        ]
+      },
+      {
+        "slotNumber": 4,
+        "startTime": "12:30",
+        "endTime": "13:30",
+        "type": "lunch-break",
+        "allocations": []
+      },
+      {
+        "slotNumber": 5,
+        "startTime": "13:30",
+        "endTime": "14:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Network and Protocols for IoT",
+            "sessionType": "lab",
+            "faculty": ["Sushanta Kumar Meher"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      },
+      {
+        "slotNumber": 6,
+        "startTime": "14:30",
+        "endTime": "15:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Network and Protocols for IoT",
+            "sessionType": "lab",
+            "faculty": ["Sushanta Kumar Meher"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      },
+      {
+        "slotNumber": 7,
+        "startTime": "15:30",
+        "endTime": "16:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Domain",
+            "sessionType": "other",
+            "faculty": [""]
+          }
+        ]
+      },
+      {
+        "slotNumber": 8,
+        "startTime": "16:30",
+        "endTime": "17:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Domain",
+            "sessionType": "other",
+            "faculty": [""]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Tuesday",
+    "slots": [
+      {
+        "slotNumber": 1,
+        "startTime": "09:30",
+        "endTime": "10:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Competitive Coding (Skill)",
+            "sessionType": "tutorial",
+            "faculty": ["Dr. Durga Prasad Tripathy"],
+            "room": "CSE-6th-A-room-301"
+          }
+        ]
+      },
+      {
+        "slotNumber": 2,
+        "startTime": "10:30",
+        "endTime": "11:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Theory of Computation and Compiler Design",
+            "sessionType": "lab",
+            "faculty": ["Manoj Kumar Sahu"],
+            "room": "CSE-6th-A-room-301"
+          }
+        ]
+      },
+      {
+        "slotNumber": 3,
+        "startTime": "11:30",
+        "endTime": "12:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Theory of Computation and Compiler Design",
+            "sessionType": "lab",
+            "faculty": ["Manoj Kumar Sahu"],
+            "room": "CSE-6th-A-room-301"
+          }
+        ]
+      },
+      {
+        "slotNumber": 4,
+        "startTime": "12:30",
+        "endTime": "13:30",
+        "type": "lunch-break",
+        "allocations": []
+      },
+      {
+        "slotNumber": 5,
+        "startTime": "13:30",
+        "endTime": "14:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Industrial IOT and Automation",
+            "sessionType": "lab",
+            "faculty": ["Trilochan Sahoo"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      },
+      {
+        "slotNumber": 6,
+        "startTime": "14:30",
+        "endTime": "15:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Industrial IOT and Automation",
+            "sessionType": "lab",
+            "faculty": ["Trilochan Sahoo"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      },
+      {
+        "slotNumber": 7,
+        "startTime": "15:30",
+        "endTime": "16:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Domain",
+            "sessionType": "other",
+            "faculty": [""]
+          }
+        ]
+      },
+      {
+        "slotNumber": 8,
+        "startTime": "16:30",
+        "endTime": "17:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Domain",
+            "sessionType": "other",
+            "faculty": [""]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Wednesday",
+    "slots": [
+      {
+        "slotNumber": 1,
+        "startTime": "09:30",
+        "endTime": "10:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Competitive Coding (Skill)",
+            "sessionType": "tutorial",
+            "faculty": ["Dr. Durga Prasad Tripathy"],
+            "room": "CSE-6th-A-room-301"
+          }
+        ]
+      },
+      {
+        "slotNumber": 2,
+        "startTime": "10:30",
+        "endTime": "11:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Theory of Computation and Compiler Design",
+            "sessionType": "lecture",
+            "faculty": ["Manoj Kumar Sahu"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      },
+      {
+        "slotNumber": 3,
+        "startTime": "11:30",
+        "endTime": "12:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Industrial IOT and Automation",
+            "sessionType": "lecture",
+            "faculty": ["Trilochan Sahoo"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      },
+      {
+        "slotNumber": 4,
+        "startTime": "12:30",
+        "endTime": "13:30",
+        "type": "lunch-break",
+        "allocations": []
+      },
+      {
+        "slotNumber": 5,
+        "startTime": "13:30",
+        "endTime": "14:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Information Security (CISCO)",
+            "sessionType": "lecture",
+            "faculty": ["Dr. Smita Patra"],
+            "room": "CSE-6th-A-room-301"
+          }
+        ]
+      },
+      {
+        "slotNumber": 6,
+        "startTime": "14:30",
+        "endTime": "15:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Minor Project-I",
+            "sessionType": "tutorial",
+            "faculty": ["Shibani Subhadarshini"],
+            "room": "CSE-6th-ALL-room-Project"
+          }
+        ]
+      },
+      {
+        "slotNumber": 7,
+        "startTime": "15:30",
+        "endTime": "16:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Network and Protocols for IoT",
+            "sessionType": "lab",
+            "faculty": ["Sushanta Kumar Meher"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      },
+      {
+        "slotNumber": 8,
+        "startTime": "16:30",
+        "endTime": "17:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Network and Protocols for IoT",
+            "sessionType": "lab",
+            "faculty": ["Sushanta Kumar Meher"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Thursday",
+    "slots": [
+      {
+        "slotNumber": 1,
+        "startTime": "09:30",
+        "endTime": "10:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Job Readiness I",
+            "sessionType": "lab",
+            "faculty": ["Madhusmita Pattanaik"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      },
+      {
+        "slotNumber": 2,
+        "startTime": "10:30",
+        "endTime": "11:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Industrial IOT and Automation",
+            "sessionType": "lab",
+            "faculty": ["Trilochan Sahoo"],
+            "room": "CSE-6th-A-room-301"
+          }
+        ]
+      },
+      {
+        "slotNumber": 3,
+        "startTime": "11:30",
+        "endTime": "12:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Network and Protocols for IoT",
+            "sessionType": "lecture",
+            "faculty": ["Sushanta Kumar Meher"],
+            "room": "CSE-6th-A-room-301"
+          }
+        ]
+      },
+      {
+        "slotNumber": 4,
+        "startTime": "12:30",
+        "endTime": "13:30",
+        "type": "lunch-break",
+        "allocations": []
+      },
+      {
+        "slotNumber": 5,
+        "startTime": "13:30",
+        "endTime": "14:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Domain",
+            "sessionType": "other",
+            "faculty": [""]
+          }
+        ]
+      },
+      {
+        "slotNumber": 6,
+        "startTime": "14:30",
+        "endTime": "15:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Domain",
+            "sessionType": "other",
+            "faculty": [""]
+          }
+        ]
+      },
+      {
+        "slotNumber": 7,
+        "startTime": "15:30",
+        "endTime": "16:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Theory of Computation and Compiler Design",
+            "sessionType": "lecture",
+            "faculty": ["Manoj Kumar Sahu"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      },
+      {
+        "slotNumber": 8,
+        "startTime": "16:30",
+        "endTime": "17:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Mentoring",
+            "sessionType": "other",
+            "faculty": ["Raj Kumar Mahanta"],
+            "room": "CSE-6th-A-room-305"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Friday",
+    "slots": [
+      {
+        "slotNumber": 1,
+        "startTime": "09:30",
+        "endTime": "10:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Industrial IOT and Automation",
+            "sessionType": "lecture",
+            "faculty": ["Trilochan Sahoo"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      },
+      {
+        "slotNumber": 2,
+        "startTime": "10:30",
+        "endTime": "11:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Competitive Coding (Skill)",
+            "sessionType": "lab",
+            "faculty": ["Dr. Durga Prasad Tripathy"],
+            "room": "CSE-6th-A-room-301"
+          }
+        ]
+      },
+      {
+        "slotNumber": 3,
+        "startTime": "11:30",
+        "endTime": "12:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Competitive Coding (Skill)",
+            "sessionType": "lab",
+            "faculty": ["Dr. Durga Prasad Tripathy"],
+            "room": "CSE-6th-A-room-301"
+          }
+        ]
+      },
+      {
+        "slotNumber": 4,
+        "startTime": "12:30",
+        "endTime": "13:30",
+        "type": "lunch-break",
+        "allocations": []
+      },
+      {
+        "slotNumber": 5,
+        "startTime": "13:30",
+        "endTime": "14:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Information Security (CISCO)",
+            "sessionType": "lab",
+            "faculty": ["Dr. Smita Patra"],
+            "room": "CSE-6th-A-room-301"
+          }
+        ]
+      },
+      {
+        "slotNumber": 6,
+        "startTime": "14:30",
+        "endTime": "15:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Information Security (CISCO)",
+            "sessionType": "lab",
+            "faculty": ["Dr. Smita Patra"],
+            "room": "CSE-6th-A-room-301"
+          }
+        ]
+      },
+      {
+        "slotNumber": 7,
+        "startTime": "15:30",
+        "endTime": "16:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Job Readiness II",
+            "sessionType": "lab",
+            "faculty": ["Subhasis Pradhan"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      },
+      {
+        "slotNumber": 8,
+        "startTime": "16:30",
+        "endTime": "17:30",
+        "type": "class",
+        "allocations": []
+      }
+    ]
+  },
+  {
+    "day": "Saturday",
+    "slots": [
+      {
+        "slotNumber": 1,
+        "startTime": "09:30",
+        "endTime": "10:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Industrial IOT and Automation",
+            "sessionType": "lecture",
+            "faculty": ["Trilochan Sahoo"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      },
+      {
+        "slotNumber": 2,
+        "startTime": "10:30",
+        "endTime": "11:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Theory of Computation and Compiler Design",
+            "sessionType": "lab",
+            "faculty": ["Manoj Kumar Sahu"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      },
+      {
+        "slotNumber": 3,
+        "startTime": "11:30",
+        "endTime": "12:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Theory of Computation and Compiler Design",
+            "sessionType": "lab",
+            "faculty": ["Manoj Kumar Sahu"],
+            "room": "CSE-6th-A-room-212"
+          }
+        ]
+      },
+      {
+        "slotNumber": 4,
+        "startTime": "12:30",
+        "endTime": "13:30",
+        "type": "lunch-break",
+        "allocations": []
+      },
+      {
+        "slotNumber": 5,
+        "startTime": "13:30",
+        "endTime": "14:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "Information Security (CISCO)",
+            "sessionType": "tutorial",
+            "faculty": ["Dr. Smita Patra"],
+            "room": "CSE-6th-A-room-220"
+          }
+        ]
+      },
+      {
+        "slotNumber": 6,
+        "startTime": "14:30",
+        "endTime": "15:30",
+        "type": "class",
+        "allocations": [
+          {
+            "batch": "A",
+            "subject": "MINOR PROJECT II",
+            "sessionType": "tutorial",
+            "faculty": ["Sarmistha Senapati"],
+            "room": "CSE-6th-ALL-room-Project"
+          }
+        ]
+      },
+      {
+        "slotNumber": 7,
+        "startTime": "15:30",
+        "endTime": "16:30",
+        "type": "class",
+        "allocations": []
+      },
+      {
+        "slotNumber": 8,
+        "startTime": "16:30",
+        "endTime": "17:30",
+        "type": "class",
+        "allocations": []
+      }
+    ]
+  }
+]
